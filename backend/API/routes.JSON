@@ -1,0 +1,19 @@
+{
+    "root": "/backside",
+    "paths": {
+        "generate": {
+            "texts": [
+                "/document/texts",
+                "/document/HTML"
+            ],
+            "description": [
+                "/document/description"
+            ],
+            "all": [
+                "/document",
+                "/document/pages"
+            ]
+        },
+        "documents": ["/documents"]
+    }
+}
